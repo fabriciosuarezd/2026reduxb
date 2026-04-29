@@ -52,7 +52,7 @@ export const authSlice = createSlice({
             .addCase(register.pending, (state) => {
                 state.isLoading = true
             })
-            .addCase(register.fulfilled, (state, acttion) => {
+            .addCase(register.fulfilled, (state, action) => {
                 state.isLoading = false
                 state.isSuccess = true
             })
@@ -64,7 +64,7 @@ export const authSlice = createSlice({
             .addCase(login.pending, (state) => {
                 state.isLoading = true
             })
-            .addCase(login.fulfilled, (state, acttion) => {
+            .addCase(login.fulfilled, (state, action) => {
                 state.isLoading = false
                 state.isSuccess = true
                 state.user = action.payload
